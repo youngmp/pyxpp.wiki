@@ -10,3 +10,5 @@ Goals:
   * Implement hotkeys for AUTO window
 * Stability indicators in ATUO
 * Implement grab and tab in AUTO
+* Add Python option to specify AUTO parameters and model parameters
+* Add Python option to change numerical parameters
