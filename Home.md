@@ -1,6 +1,7 @@
 Welcome to the pyxpp wiki!
 
 Goals:
+* Start with python GUI for auto?
 * XPP API functions...
   * Too many to fill out
   * Make sure each/most relevant XPP functions have a corresponding python call. Minimize number of available functions.
